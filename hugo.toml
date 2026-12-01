@@ -1,0 +1,125 @@
+baseURL = 'https://pawutj.github.io/'
+locale = 'en-us'
+title = "pawutj's Walkthroughs"
+theme = 'PaperMod'
+
+enableRobotsTXT = true
+enableEmoji = true
+hasCJKLanguage = true
+pygmentsUseClasses = true
+
+paginate = 10
+
+[minify]
+  disableXML = true
+
+[params]
+  env = 'production'
+  title = "pawutj's Walkthroughs"
+  description = "CTF, HackTheBox, and security walkthroughs by pawutj"
+  keywords = ['blog', 'walkthrough', 'ctf', 'hackthebox', 'htb', 'security', 'pentest']
+  author = 'pawutj'
+  defaultTheme = 'auto'
+  disableThemeToggle = false
+  ShowShareButtons = true
+  ShowReadingTime = true
+  displayFullLangName = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowRssButtonInSectionTermList = true
+  ShowToc = true
+  TocOpen = false
+  comments = false
+  hidemeta = false
+  hideSummary = false
+  showtoc = true
+  tocopen = false
+
+  # home-info mode
+  [params.homeInfoParams]
+    Title = "pawutj's Walkthroughs \U0001F6E1️"
+    Content = "Write-ups and walkthroughs of CTF challenges and HackTheBox machines — recon, foothold, privilege escalation, and lessons learned."
+
+  [[params.socialIcons]]
+    name = 'github'
+    url = 'https://github.com/pawutj'
+
+  [params.assets]
+    disableHLJS = true
+    favicon = '/favicon.ico'
+
+  [params.cover]
+    hidden = false
+    hiddenInList = false
+    hiddenInSingle = false
+
+  [params.fuseOpts]
+    isCaseSensitive = false
+    shouldSort = true
+    location = 0
+    distance = 1000
+    threshold = 0.4
+    minMatchCharLength = 0
+    keys = ['title', 'permalink', 'summary', 'content']
+
+[[menu.main]]
+  identifier = 'archive'
+  name = 'Archive'
+  url = '/archives/'
+  weight = 10
+
+[[menu.main]]
+  identifier = 'categories'
+  name = 'Machines'
+  url = '/categories/'
+  weight = 20
+
+[[menu.main]]
+  identifier = 'tags'
+  name = 'Tags'
+  url = '/tags/'
+  weight = 30
+
+[[menu.main]]
+  identifier = 'search'
+  name = 'Search'
+  url = '/search/'
+  weight = 40
+
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
+  series = 'series'
+
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+    codeFences = true
+    guessSyntax = true
+    lineNos = true
+    style = 'monokai'
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.tableOfContents]
+    endLevel = 3
+    ordered = false
+    startLevel = 2
+
+[privacy]
+  [privacy.vimeo]
+    disabled = false
+    simple = true
+  [privacy.twitter]
+    disabled = false
+    enableDNT = true
+    simple = true
+  [privacy.instagram]
+    disabled = false
+    simple = true
+  [privacy.youtube]
+    disabled = false
+    privacyEnhanced = true

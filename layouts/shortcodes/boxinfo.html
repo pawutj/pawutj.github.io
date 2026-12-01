@@ -1,0 +1,12 @@
+<div class="box-info">
+  <table>
+    <tbody>
+      {{ with .Get "platform" }}<tr><th>Platform</th><td>{{ . }}</td></tr>{{ end }}
+      {{ with .Get "os" }}<tr><th>OS</th><td>{{ . }}</td></tr>{{ end }}
+      {{ with .Get "difficulty" }}<tr><th>Difficulty</th><td>{{ . }}</td></tr>{{ end }}
+      {{ with .Get "ip" }}<tr><th>IP</th><td><code>{{ . }}</code></td></tr>{{ end }}
+      {{ with .Get "points" }}<tr><th>Points</th><td>{{ . }}</td></tr>{{ end }}
+      {{ with .Get "release" }}<tr><th>Release</th><td>{{ . }}</td></tr>{{ end }}
+    </tbody>
+  </table>
+</div>

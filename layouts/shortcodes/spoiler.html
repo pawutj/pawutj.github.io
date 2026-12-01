@@ -1,0 +1,6 @@
+<details class="spoiler">
+  <summary>{{ with .Get "title" }}{{ . }}{{ else }}Spoiler{{ end }}</summary>
+
+{{ .Inner | markdownify }}
+
+</details>
